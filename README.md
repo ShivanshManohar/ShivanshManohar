@@ -88,4 +88,3 @@ Multi-step conversational companion and caregiver intelligence backend tracking 
 - **GitHub:** [github.com/ShivanshManohar](https://github.com/ShivanshManohar)
 - **LinkedIn:** [linkedin.com/in/shivanshmanohar](https://linkedin.com/in/shivanshmanohar)
 - **Email:** shivanshmanohar95@gmail.com
-- **Instagram:** [@callmechronicl](https://instagram.com/callmechronicl)
